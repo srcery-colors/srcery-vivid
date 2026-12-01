@@ -26,13 +26,19 @@ colors:
   # Extra colors
   orange: "FF5F00"
   bright_orange: "FF8700"
+  teal: "008080"
+  dark_blue: "1E5181"
+  dark_red: "4F2321"
+  dark_green: "294229"
+  dark_yellow: "433519"
+  dim_green: "2E5C2E"
   hard_black: "0E0D0C"
-  xgray1: "1C1B19"
-  xgray2: "262522"
-  xgray3: "312F2C"
-  xgray4: "3B3935"
-  xgray5: "45433E"
-  xgray6: "504D47"
+  gray1: "1C1B19"
+  gray2: "262522"
+  gray3: "312F2C"
+  gray4: "3B3935"
+  gray5: "45433E"
+  gray6: "504D47"
 
 core:
   normal_text:
